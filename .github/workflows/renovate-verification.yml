@@ -1,0 +1,19 @@
+name: Renovate macOS runner verification
+on: workflow_dispatch
+permissions: {}
+jobs:
+  literal:
+    if: false
+    runs-on: macos-14
+    steps:
+      - run: echo verification only
+  larger:
+    if: false
+    runs-on: macos-14-xlarge
+    steps:
+      - run: echo verification only
+  intel:
+    if: false
+    runs-on: macos-15-intel
+    steps:
+      - run: echo verification only
